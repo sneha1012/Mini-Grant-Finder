@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-12T07:00:33.907576",
+    "generated_at": "2026-12-15T11:17:25.324728",
     "total_grants": 83,
     "tag": "daily",
     "version": "1.0"
@@ -32,7 +32,7 @@
       "matched_programs": [],
       "priority": "medium",
       "discovered_date": "2026-08-18T22:33:00",
-      "last_updated": "2026-12-12T07:00:33.509854"
+      "last_updated": "2026-12-15T11:17:24.928685"
     },
     {
       "grant_id": "94891344a49d82db",
@@ -62,7 +62,7 @@
       "matched_programs": [],
       "priority": "medium",
       "discovered_date": "2026-09-17T16:25:00",
-      "last_updated": "2026-12-12T07:00:33.509828"
+      "last_updated": "2026-12-15T11:17:24.928653"
     },
     {
       "grant_id": "4d2a8dfce71d6cc3",
@@ -90,7 +90,7 @@
       "matched_programs": [],
       "priority": "medium",
       "discovered_date": "2026-08-17T16:32:00",
-      "last_updated": "2026-12-12T07:00:33.509857"
+      "last_updated": "2026-12-15T11:17:24.928687"
     },
     {
       "grant_id": "56d221a2d5bbdaef",
@@ -116,8 +116,8 @@
       "relevance_score": 46.8,
       "matched_programs": [],
       "priority": "medium",
-      "discovered_date": "2026-12-12T06:59:10.122207",
-      "last_updated": "2026-12-12T07:00:33.509669"
+      "discovered_date": "2026-12-15T11:16:00.909245",
+      "last_updated": "2026-12-15T11:17:24.928489"
     },
     {
       "grant_id": "fb6bc0e7c2df48e6",
@@ -147,7 +147,7 @@
       "matched_programs": [],
       "priority": "medium",
       "discovered_date": "2026-09-18T08:00:00",
-      "last_updated": "2026-12-12T07:00:33.509823"
+      "last_updated": "2026-12-15T11:17:24.928648"
     },
     {
       "grant_id": "14430a623610b6ce",
@@ -174,7 +174,7 @@
       "matched_programs": [],
       "priority": "medium",
       "discovered_date": "2026-09-09T17:07:00",
-      "last_updated": "2026-12-12T07:00:33.509832"
+      "last_updated": "2026-12-15T11:17:24.928659"
     },
     {
       "grant_id": "8861c23c34958097",
@@ -200,7 +200,7 @@
       "matched_programs": [],
       "priority": "medium",
       "discovered_date": "2026-12-02T07:01:00",
-      "last_updated": "2026-12-12T07:00:33.509783"
+      "last_updated": "2026-12-15T11:17:24.928608"
     },
     {
       "grant_id": "58cf48e72b649433",
@@ -230,7 +230,7 @@
       "matched_programs": [],
       "priority": "medium",
       "discovered_date": "2026-07-23T15:00:00",
-      "last_updated": "2026-12-12T07:00:33.509872"
+      "last_updated": "2026-12-15T11:17:24.928698"
     },
     {
       "grant_id": "02118fcd141b1208",
@@ -258,7 +258,7 @@
       "matched_programs": [],
       "priority": "medium",
       "discovered_date": "2026-07-08T19:00:00",
-      "last_updated": "2026-12-12T07:00:33.509882"
+      "last_updated": "2026-12-15T11:17:24.928705"
     },
     {
       "grant_id": "644557d95a9d60a5",
@@ -285,8 +285,8 @@
       "relevance_score": 41.6,
       "matched_programs": [],
       "priority": "monitor",
-      "discovered_date": "2026-12-12T06:59:10.123426",
-      "last_updated": "2026-12-12T07:00:33.509735"
+      "discovered_date": "2026-12-15T11:16:00.910473",
+      "last_updated": "2026-12-15T11:17:24.928556"
     },
     {
       "grant_id": "3d31ab3faf142856",
@@ -315,8 +315,8 @@
         "resilience_nursery"
       ],
       "priority": "monitor",
-      "discovered_date": "2026-12-12T06:59:10.123352",
-      "last_updated": "2026-12-12T07:00:33.509732"
+      "discovered_date": "2026-12-15T11:16:00.910397",
+      "last_updated": "2026-12-15T11:17:24.928554"
     },
     {
       "grant_id": "c0c1fc638ae22ccb",
@@ -339,8 +339,8 @@
       "relevance_score": 40.9,
       "matched_programs": [],
       "priority": "medium",
-      "discovered_date": "2026-12-12T06:59:10.123959",
-      "last_updated": "2026-12-12T07:00:33.509758"
+      "discovered_date": "2026-12-15T11:16:00.911094",
+      "last_updated": "2026-12-15T11:17:24.928580"
     },
     {
       "grant_id": "500894955788da09",
@@ -367,8 +367,8 @@
       "relevance_score": 40.5,
       "matched_programs": [],
       "priority": "medium",
-      "discovered_date": "2026-12-12T06:59:10.122176",
-      "last_updated": "2026-12-12T07:00:33.509651"
+      "discovered_date": "2026-12-15T11:16:00.909217",
+      "last_updated": "2026-12-15T11:17:24.928467"
     },
     {
       "grant_id": "453d919c19c664bf",
@@ -395,7 +395,7 @@
       "matched_programs": [],
       "priority": "high",
       "discovered_date": "2026-08-28T20:30:00",
-      "last_updated": "2026-12-12T07:00:33.509843"
+      "last_updated": "2026-12-15T11:17:24.928672"
     },
     {
       "grant_id": "e2830ebc831ea79d",
@@ -422,7 +422,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-11-06T16:00:00",
-      "last_updated": "2026-12-12T07:00:33.509793"
+      "last_updated": "2026-12-15T11:17:24.928618"
     },
     {
       "grant_id": "d6595a2d70997ffb",
@@ -452,7 +452,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-10-01T20:22:00",
-      "last_updated": "2026-12-12T07:00:33.509808"
+      "last_updated": "2026-12-15T11:17:24.928633"
     },
     {
       "grant_id": "5f5923f6961907a5",
@@ -480,8 +480,8 @@
       "relevance_score": 38.8,
       "matched_programs": [],
       "priority": "monitor",
-      "discovered_date": "2026-12-12T06:59:10.122223",
-      "last_updated": "2026-12-12T07:00:33.509672"
+      "discovered_date": "2026-12-15T11:16:00.909262",
+      "last_updated": "2026-12-15T11:17:24.928492"
     },
     {
       "grant_id": "b78c54b8158f8e51",
@@ -506,8 +506,8 @@
       "relevance_score": 38.8,
       "matched_programs": [],
       "priority": "monitor",
-      "discovered_date": "2026-12-12T06:59:10.123499",
-      "last_updated": "2026-12-12T07:00:33.509742"
+      "discovered_date": "2026-12-15T11:16:00.910549",
+      "last_updated": "2026-12-15T11:17:24.928563"
     },
     {
       "grant_id": "254127b6d54ddb56",
@@ -536,7 +536,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-12-04T01:00:00",
-      "last_updated": "2026-12-12T07:00:33.509780"
+      "last_updated": "2026-12-15T11:17:24.928605"
     },
     {
       "grant_id": "688109f5b9d600f7",
@@ -563,7 +563,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-09-25T15:00:00",
-      "last_updated": "2026-12-12T07:00:33.509818"
+      "last_updated": "2026-12-15T11:17:24.928643"
     },
     {
       "grant_id": "25835faa0fce2533",
@@ -591,8 +591,8 @@
       "relevance_score": 36.0,
       "matched_programs": [],
       "priority": "low",
-      "discovered_date": "2026-12-12T06:59:10.123194",
-      "last_updated": "2026-12-12T07:00:33.509698"
+      "discovered_date": "2026-12-15T11:16:00.910241",
+      "last_updated": "2026-12-15T11:17:24.928520"
     },
     {
       "grant_id": "c1bfd1ee65d398aa",
@@ -619,8 +619,8 @@
       "relevance_score": 35.0,
       "matched_programs": [],
       "priority": "monitor",
-      "discovered_date": "2026-12-12T06:59:10.123284",
-      "last_updated": "2026-12-12T07:00:33.509714"
+      "discovered_date": "2026-12-15T11:16:00.910328",
+      "last_updated": "2026-12-15T11:17:24.928536"
     },
     {
       "grant_id": "196168f5aded8279",
@@ -647,7 +647,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-10-06T00:02:00",
-      "last_updated": "2026-12-12T07:00:33.509805"
+      "last_updated": "2026-12-15T11:17:24.928631"
     },
     {
       "grant_id": "f6c7bbcc7c22ccaf",
@@ -673,7 +673,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-08-03T15:40:00",
-      "last_updated": "2026-12-12T07:00:33.509867"
+      "last_updated": "2026-12-15T11:17:24.928695"
     },
     {
       "grant_id": "a08a29ca2330238f",
@@ -699,7 +699,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-08-12T19:58:00",
-      "last_updated": "2026-12-12T07:00:33.509859"
+      "last_updated": "2026-12-15T11:17:24.928689"
     },
     {
       "grant_id": "32fb146c6406626d",
@@ -725,8 +725,8 @@
       "relevance_score": 32.6,
       "matched_programs": [],
       "priority": "monitor",
-      "discovered_date": "2026-12-12T06:59:10.123237",
-      "last_updated": "2026-12-12T07:00:33.509707"
+      "discovered_date": "2026-12-15T11:16:00.910283",
+      "last_updated": "2026-12-15T11:17:24.928528"
     },
     {
       "grant_id": "54f1f57ed33bdc93",
@@ -752,8 +752,8 @@
       "relevance_score": 32.6,
       "matched_programs": [],
       "priority": "monitor",
-      "discovered_date": "2026-12-12T06:59:10.123512",
-      "last_updated": "2026-12-12T07:00:33.509745"
+      "discovered_date": "2026-12-15T11:16:00.910565",
+      "last_updated": "2026-12-15T11:17:24.928566"
     },
     {
       "grant_id": "dec4dd11c7505d00",
@@ -780,7 +780,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-07-06T18:27:00",
-      "last_updated": "2026-12-12T07:00:33.509887"
+      "last_updated": "2026-12-15T11:17:24.928708"
     },
     {
       "grant_id": "fdd1d29f634cc1c4",
@@ -806,7 +806,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-10-14T18:59:00",
-      "last_updated": "2026-12-12T07:00:33.509798"
+      "last_updated": "2026-12-15T11:17:24.928623"
     },
     {
       "grant_id": "31742f282f41db49",
@@ -831,8 +831,8 @@
       "relevance_score": 30.7,
       "matched_programs": [],
       "priority": "low",
-      "discovered_date": "2026-12-12T06:59:10.122197",
-      "last_updated": "2026-12-12T07:00:33.509666"
+      "discovered_date": "2026-12-15T11:16:00.909235",
+      "last_updated": "2026-12-15T11:17:24.928485"
     },
     {
       "grant_id": "2d6fbcb8e7952ff1",
@@ -857,8 +857,8 @@
       "relevance_score": 30.7,
       "matched_programs": [],
       "priority": "monitor",
-      "discovered_date": "2026-12-12T06:59:10.123531",
-      "last_updated": "2026-12-12T07:00:33.509750"
+      "discovered_date": "2026-12-15T11:16:00.910584",
+      "last_updated": "2026-12-15T11:17:24.928571"
     },
     {
       "grant_id": "11325c33673e0be1",
@@ -881,8 +881,8 @@
       "relevance_score": 30.7,
       "matched_programs": [],
       "priority": "low",
-      "discovered_date": "2026-12-12T06:59:10.123978",
-      "last_updated": "2026-12-12T07:00:33.509764"
+      "discovered_date": "2026-12-15T11:16:00.911123",
+      "last_updated": "2026-12-15T11:17:24.928585"
     },
     {
       "grant_id": "3ee530e10b2ec4b2",
@@ -908,7 +908,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-09-30T18:10:00",
-      "last_updated": "2026-12-12T07:00:33.509815"
+      "last_updated": "2026-12-15T11:17:24.928641"
     },
     {
       "grant_id": "2889789d98729bc7",
@@ -937,7 +937,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-12-10T22:57:00",
-      "last_updated": "2026-12-12T07:00:33.509773"
+      "last_updated": "2026-12-15T11:17:24.928599"
     },
     {
       "grant_id": "3788b9569827557e",
@@ -964,7 +964,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-08-21T22:42:00",
-      "last_updated": "2026-12-12T07:00:33.509849"
+      "last_updated": "2026-12-15T11:17:24.928678"
     },
     {
       "grant_id": "fbed14702f35fc9c",
@@ -988,7 +988,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-09-17T17:28:00",
-      "last_updated": "2026-12-12T07:00:33.509825"
+      "last_updated": "2026-12-15T11:17:24.928651"
     },
     {
       "grant_id": "61b610f95ff32ccb",
@@ -1013,8 +1013,8 @@
       "relevance_score": 29.4,
       "matched_programs": [],
       "priority": "monitor",
-      "discovered_date": "2026-12-12T06:59:10.123521",
-      "last_updated": "2026-12-12T07:00:33.509747"
+      "discovered_date": "2026-12-15T11:16:00.910574",
+      "last_updated": "2026-12-15T11:17:24.928569"
     },
     {
       "grant_id": "b6e2efcd4f3e9e9f",
@@ -1037,8 +1037,8 @@
       "relevance_score": 28.8,
       "matched_programs": [],
       "priority": "low",
-      "discovered_date": "2026-12-12T06:59:10.124016",
-      "last_updated": "2026-12-12T07:00:33.509769"
+      "discovered_date": "2026-12-15T11:16:00.911192",
+      "last_updated": "2026-12-15T11:17:24.928591"
     },
     {
       "grant_id": "473314ee84106ae4",
@@ -1065,8 +1065,8 @@
       "relevance_score": 28.4,
       "matched_programs": [],
       "priority": "monitor",
-      "discovered_date": "2026-12-12T06:59:10.123177",
-      "last_updated": "2026-12-12T07:00:33.509695"
+      "discovered_date": "2026-12-15T11:16:00.910228",
+      "last_updated": "2026-12-15T11:17:24.928518"
     },
     {
       "grant_id": "fc205aac752a2334",
@@ -1091,8 +1091,8 @@
       "relevance_score": 28.4,
       "matched_programs": [],
       "priority": "low",
-      "discovered_date": "2026-12-12T06:59:10.123215",
-      "last_updated": "2026-12-12T07:00:33.509701"
+      "discovered_date": "2026-12-15T11:16:00.910261",
+      "last_updated": "2026-12-15T11:17:24.928523"
     },
     {
       "grant_id": "251d8a20da5c1489",
@@ -1119,8 +1119,8 @@
       "relevance_score": 27.9,
       "matched_programs": [],
       "priority": "monitor",
-      "discovered_date": "2026-12-12T06:59:10.123441",
-      "last_updated": "2026-12-12T07:00:33.509738"
+      "discovered_date": "2026-12-15T11:16:00.910488",
+      "last_updated": "2026-12-15T11:17:24.928560"
     },
     {
       "grant_id": "a1ce8cf8dd4a0550",
@@ -1146,7 +1146,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-07-15T16:40:00",
-      "last_updated": "2026-12-12T07:00:33.509874"
+      "last_updated": "2026-12-15T11:17:24.928700"
     },
     {
       "grant_id": "e90df78e5fa06c67",
@@ -1172,7 +1172,33 @@
       "matched_programs": [],
       "priority": "high",
       "discovered_date": "2026-11-12T17:00:00",
-      "last_updated": "2026-12-12T07:00:33.509790"
+      "last_updated": "2026-12-15T11:17:24.928615"
+    },
+    {
+      "grant_id": "4ee713d0285695c1",
+      "name": "FY 2026-27 California State Nonprofit Security Grant Program RFP",
+      "source": "rss_ca_grants_portal",
+      "url": "https://www.grants.ca.gov/grants/fy-2026-27-california-state-nonprofit-security-grant-program-rfp/",
+      "amount_min": 0.0,
+      "amount_max": 0.0,
+      "amount_text": "",
+      "deadline": null,
+      "deadline_text": "",
+      "status": "unknown",
+      "grant_type": "state_grant",
+      "description": "The purpose of the CSNSGP is to provide funding support for targethardening and other security enhancements to nonprofit organizationsthat are at high risk for violent attacks and hate crimes due to ideology,beliefs, or mission. The CSNSGP seeks to integrate the preparednessactivities of nonprofit organizations with broader state and localpreparedness efforts. The CSNSGP also promotes emergencypreparedness coordination and collaboration activities between publicand private community representati",
+      "focus_areas": [
+        "Community Development"
+      ],
+      "geographic_scope": "California",
+      "eligibility_notes": "",
+      "how_to_apply": "See https://www.grants.ca.gov/grants/fy-2026-27-california-state-nonprofit-security-grant-program-rfp/",
+      "funder": "FY 2026",
+      "relevance_score": 27.0,
+      "matched_programs": [],
+      "priority": "low",
+      "discovered_date": "2026-12-14T16:00:00",
+      "last_updated": "2026-12-15T11:17:24.928596"
     },
     {
       "grant_id": "74992d315d4bb335",
@@ -1197,8 +1223,8 @@
       "relevance_score": 26.5,
       "matched_programs": [],
       "priority": "low",
-      "discovered_date": "2026-12-12T06:59:10.123226",
-      "last_updated": "2026-12-12T07:00:33.509704"
+      "discovered_date": "2026-12-15T11:16:00.910272",
+      "last_updated": "2026-12-15T11:17:24.928526"
     },
     {
       "grant_id": "fecaf1c00fe6fc21",
@@ -1224,7 +1250,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-10-01T07:00:00",
-      "last_updated": "2026-12-12T07:00:33.509810"
+      "last_updated": "2026-12-15T11:17:24.928636"
     },
     {
       "grant_id": "1140fd4a1335f65d",
@@ -1251,7 +1277,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-09-15T20:00:00",
-      "last_updated": "2026-12-12T07:00:33.509830"
+      "last_updated": "2026-12-15T11:17:24.928656"
     },
     {
       "grant_id": "0b55b2cc35f759d3",
@@ -1275,7 +1301,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-09-30T18:33:00",
-      "last_updated": "2026-12-12T07:00:33.509813"
+      "last_updated": "2026-12-15T11:17:24.928638"
     },
     {
       "grant_id": "8b14b9faa997380d",
@@ -1299,7 +1325,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-10-08T07:01:00",
-      "last_updated": "2026-12-12T07:00:33.509800"
+      "last_updated": "2026-12-15T11:17:24.928626"
     },
     {
       "grant_id": "7969c86fe339fe0d",
@@ -1327,8 +1353,8 @@
       "relevance_score": 25.6,
       "matched_programs": [],
       "priority": "monitor",
-      "discovered_date": "2026-12-12T06:59:10.122252",
-      "last_updated": "2026-12-12T07:00:33.509678"
+      "discovered_date": "2026-12-15T11:16:00.909290",
+      "last_updated": "2026-12-15T11:17:24.928498"
     },
     {
       "grant_id": "9c44db49756102ff",
@@ -1354,33 +1380,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-09-21T19:30:00",
-      "last_updated": "2026-12-12T07:00:33.509821"
-    },
-    {
-      "grant_id": "0366cb42e97b90a6",
-      "name": "OPIOID AND STIMULANT USE DISORDER PREVENTION AND EDUCATION",
-      "source": "rss_ca_grants_portal",
-      "url": "https://www.grants.ca.gov/grants/opioid-and-stimulant-use-disorder-prevention-and-education/",
-      "amount_min": 0.0,
-      "amount_max": 0.0,
-      "amount_text": "",
-      "deadline": null,
-      "deadline_text": "",
-      "status": "unknown",
-      "grant_type": "state_grant",
-      "description": "This funding opportunity will support programs addressing opioid use, stimulant use and polysubstance use in California's communities, which have been impacted by the opioid and stimulant use disorder crises. While California has made significant progress in addressing the opioid epidemic, in 2024 there were still 5,462 overdose deaths reported1.The goals of this funding opportunity are to support awareness, outreach and education addressing opioids and stimulants, as well as polysubstance use,",
-      "focus_areas": [
-        "Community Development"
-      ],
-      "geographic_scope": "California",
-      "eligibility_notes": "",
-      "how_to_apply": "See https://www.grants.ca.gov/grants/opioid-and-stimulant-use-disorder-prevention-and-education/",
-      "funder": "",
-      "relevance_score": 25.0,
-      "matched_programs": [],
-      "priority": "low",
-      "discovered_date": "2026-06-24T17:00:00",
-      "last_updated": "2026-12-12T07:00:33.509892"
+      "last_updated": "2026-12-15T11:17:24.928646"
     },
     {
       "grant_id": "77d323a9e7653ecb",
@@ -1408,8 +1408,8 @@
       "relevance_score": 23.6,
       "matched_programs": [],
       "priority": "low",
-      "discovered_date": "2026-12-12T06:59:10.123150",
-      "last_updated": "2026-12-12T07:00:33.509689"
+      "discovered_date": "2026-12-15T11:16:00.910199",
+      "last_updated": "2026-12-15T11:17:24.928511"
     },
     {
       "grant_id": "090c8e4a1f143939",
@@ -1436,7 +1436,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-08-05T19:55:00",
-      "last_updated": "2026-12-12T07:00:33.509865"
+      "last_updated": "2026-12-15T11:17:24.928693"
     },
     {
       "grant_id": "32ff5f419e7ae3a7",
@@ -1460,7 +1460,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-07-30T20:48:00",
-      "last_updated": "2026-12-12T07:00:33.509870"
+      "last_updated": "2026-12-15T11:17:24.928697"
     },
     {
       "grant_id": "747a2132a6d5c255",
@@ -1486,7 +1486,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-12-09T22:29:00",
-      "last_updated": "2026-12-12T07:00:33.509776"
+      "last_updated": "2026-12-15T11:17:24.928602"
     },
     {
       "grant_id": "00c2ace458fb9708",
@@ -1509,8 +1509,8 @@
       "relevance_score": 21.1,
       "matched_programs": [],
       "priority": "low",
-      "discovered_date": "2026-12-12T06:59:10.124025",
-      "last_updated": "2026-12-12T07:00:33.509771"
+      "discovered_date": "2026-12-15T11:16:00.911205",
+      "last_updated": "2026-12-15T11:17:24.928594"
     },
     {
       "grant_id": "ee3878d083ec9ad1",
@@ -1539,7 +1539,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-09-08T17:30:00",
-      "last_updated": "2026-12-12T07:00:33.509837"
+      "last_updated": "2026-12-15T11:17:24.928664"
     },
     {
       "grant_id": "8e1216a42673bd6e",
@@ -1569,8 +1569,8 @@
       "relevance_score": 20.2,
       "matched_programs": [],
       "priority": "low",
-      "discovered_date": "2026-12-12T06:59:10.123125",
-      "last_updated": "2026-12-12T07:00:33.509680"
+      "discovered_date": "2026-12-15T11:16:00.910170",
+      "last_updated": "2026-12-15T11:17:24.928501"
     },
     {
       "grant_id": "317382940561dfd2",
@@ -1599,8 +1599,8 @@
       "relevance_score": 19.8,
       "matched_programs": [],
       "priority": "low",
-      "discovered_date": "2026-12-12T06:59:10.123138",
-      "last_updated": "2026-12-12T07:00:33.509685"
+      "discovered_date": "2026-12-15T11:16:00.910187",
+      "last_updated": "2026-12-15T11:17:24.928507"
     },
     {
       "grant_id": "56af20566ba749ca",
@@ -1626,7 +1626,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-07-08T18:02:00",
-      "last_updated": "2026-12-12T07:00:33.509885"
+      "last_updated": "2026-12-15T11:17:24.928707"
     },
     {
       "grant_id": "3815bf5fc807ddb4",
@@ -1652,7 +1652,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-10-23T22:31:00",
-      "last_updated": "2026-12-12T07:00:33.509795"
+      "last_updated": "2026-12-15T11:17:24.928621"
     },
     {
       "grant_id": "b9548168149d72f5",
@@ -1677,8 +1677,8 @@
       "relevance_score": 18.8,
       "matched_programs": [],
       "priority": "low",
-      "discovered_date": "2026-12-12T06:59:10.123259",
-      "last_updated": "2026-12-12T07:00:33.509712"
+      "discovered_date": "2026-12-15T11:16:00.910304",
+      "last_updated": "2026-12-15T11:17:24.928533"
     },
     {
       "grant_id": "3dace5b0c20fd9ca",
@@ -1706,8 +1706,8 @@
       "relevance_score": 18.2,
       "matched_programs": [],
       "priority": "monitor",
-      "discovered_date": "2026-12-12T06:59:10.122238",
-      "last_updated": "2026-12-12T07:00:33.509675"
+      "discovered_date": "2026-12-15T11:16:00.909277",
+      "last_updated": "2026-12-15T11:17:24.928495"
     },
     {
       "grant_id": "2f87322d6a584899",
@@ -1734,8 +1734,8 @@
       "relevance_score": 18.2,
       "matched_programs": [],
       "priority": "low",
-      "discovered_date": "2026-12-12T06:59:10.123248",
-      "last_updated": "2026-12-12T07:00:33.509709"
+      "discovered_date": "2026-12-15T11:16:00.910293",
+      "last_updated": "2026-12-15T11:17:24.928531"
     },
     {
       "grant_id": "2ca44ea3416dba4c",
@@ -1761,7 +1761,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-09-01T14:54:00",
-      "last_updated": "2026-12-12T07:00:33.509839"
+      "last_updated": "2026-12-15T11:17:24.928666"
     },
     {
       "grant_id": "92fd9851fa8a38e0",
@@ -1788,7 +1788,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-08-06T00:00:00",
-      "last_updated": "2026-12-12T07:00:33.509861"
+      "last_updated": "2026-12-15T11:17:24.928691"
     },
     {
       "grant_id": "7564de54364d8dc2",
@@ -1811,8 +1811,8 @@
       "relevance_score": 15.9,
       "matched_programs": [],
       "priority": "low",
-      "discovered_date": "2026-12-12T06:59:10.123846",
-      "last_updated": "2026-12-12T07:00:33.509753"
+      "discovered_date": "2026-12-15T11:16:00.910918",
+      "last_updated": "2026-12-15T11:17:24.928574"
     },
     {
       "grant_id": "e9be3e78fc5c2cdc",
@@ -1840,8 +1840,8 @@
       "relevance_score": 13.2,
       "matched_programs": [],
       "priority": "monitor",
-      "discovered_date": "2026-12-12T06:59:10.123162",
-      "last_updated": "2026-12-12T07:00:33.509692"
+      "discovered_date": "2026-12-15T11:16:00.910212",
+      "last_updated": "2026-12-15T11:17:24.928514"
     },
     {
       "grant_id": "1f099c3818b63386",
@@ -1865,7 +1865,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-08-19T16:00:00",
-      "last_updated": "2026-12-12T07:00:33.509852"
+      "last_updated": "2026-12-15T11:17:24.928682"
     },
     {
       "grant_id": "bab237241161b292",
@@ -1892,7 +1892,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-07-15T05:00:00",
-      "last_updated": "2026-12-12T07:00:33.509880"
+      "last_updated": "2026-12-15T11:17:24.928701"
     },
     {
       "grant_id": "d7b561048c229600",
@@ -1919,7 +1919,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-11-23T20:30:00",
-      "last_updated": "2026-12-12T07:00:33.509785"
+      "last_updated": "2026-12-15T11:17:24.928610"
     },
     {
       "grant_id": "8ecb1e04cc3387c4",
@@ -1945,7 +1945,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-09-09T16:54:00",
-      "last_updated": "2026-12-12T07:00:33.509835"
+      "last_updated": "2026-12-15T11:17:24.928661"
     },
     {
       "grant_id": "daa705b00332a8eb",
@@ -1971,7 +1971,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-07-15T05:00:00",
-      "last_updated": "2026-12-12T07:00:33.509877"
+      "last_updated": "2026-12-15T11:17:24.928703"
     },
     {
       "grant_id": "541e8b8cb12cc76c",
@@ -1996,8 +1996,8 @@
       "relevance_score": 9.0,
       "matched_programs": [],
       "priority": "low",
-      "discovered_date": "2026-12-12T06:59:10.123328",
-      "last_updated": "2026-12-12T07:00:33.509724"
+      "discovered_date": "2026-12-15T11:16:00.910374",
+      "last_updated": "2026-12-15T11:17:24.928547"
     },
     {
       "grant_id": "dde5fd9469c67c9a",
@@ -2021,7 +2021,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-07-01T16:00:00",
-      "last_updated": "2026-12-12T07:00:33.509890"
+      "last_updated": "2026-12-15T11:17:24.928710"
     },
     {
       "grant_id": "a0ec71472b80568f",
@@ -2046,8 +2046,8 @@
       "relevance_score": 0.0,
       "matched_programs": [],
       "priority": "low",
-      "discovered_date": "2026-12-12T06:59:10.123297",
-      "last_updated": "2026-12-12T07:00:33.509717"
+      "discovered_date": "2026-12-15T11:16:00.910339",
+      "last_updated": "2026-12-15T11:17:24.928539"
     },
     {
       "grant_id": "2a4089cfce507bda",
@@ -2072,8 +2072,8 @@
       "relevance_score": 0.0,
       "matched_programs": [],
       "priority": "low",
-      "discovered_date": "2026-12-12T06:59:10.123307",
-      "last_updated": "2026-12-12T07:00:33.509719"
+      "discovered_date": "2026-12-15T11:16:00.910348",
+      "last_updated": "2026-12-15T11:17:24.928541"
     },
     {
       "grant_id": "b2f1fad76f48cb69",
@@ -2098,8 +2098,8 @@
       "relevance_score": 0.0,
       "matched_programs": [],
       "priority": "low",
-      "discovered_date": "2026-12-12T06:59:10.123316",
-      "last_updated": "2026-12-12T07:00:33.509722"
+      "discovered_date": "2026-12-15T11:16:00.910357",
+      "last_updated": "2026-12-15T11:17:24.928544"
     },
     {
       "grant_id": "529e42c7d53c7b25",
@@ -2124,8 +2124,8 @@
       "relevance_score": 0.0,
       "matched_programs": [],
       "priority": "low",
-      "discovered_date": "2026-12-12T06:59:10.123340",
-      "last_updated": "2026-12-12T07:00:33.509729"
+      "discovered_date": "2026-12-15T11:16:00.910384",
+      "last_updated": "2026-12-15T11:17:24.928551"
     },
     {
       "grant_id": "8d314d8b0fe5e996",
@@ -2148,8 +2148,8 @@
       "relevance_score": 0.0,
       "matched_programs": [],
       "priority": "low",
-      "discovered_date": "2026-12-12T06:59:10.123872",
-      "last_updated": "2026-12-12T07:00:33.509756"
+      "discovered_date": "2026-12-15T11:16:00.910955",
+      "last_updated": "2026-12-15T11:17:24.928577"
     },
     {
       "grant_id": "162f1ce677f275c4",
@@ -2172,8 +2172,8 @@
       "relevance_score": 0.0,
       "matched_programs": [],
       "priority": "low",
-      "discovered_date": "2026-12-12T06:59:10.123969",
-      "last_updated": "2026-12-12T07:00:33.509761"
+      "discovered_date": "2026-12-15T11:16:00.911109",
+      "last_updated": "2026-12-15T11:17:24.928583"
     },
     {
       "grant_id": "ff2d4929e6180851",
@@ -2196,8 +2196,8 @@
       "relevance_score": 0.0,
       "matched_programs": [],
       "priority": "low",
-      "discovered_date": "2026-12-12T06:59:10.124008",
-      "last_updated": "2026-12-12T07:00:33.509766"
+      "discovered_date": "2026-12-15T11:16:00.911177",
+      "last_updated": "2026-12-15T11:17:24.928588"
     },
     {
       "grant_id": "5877c2b23e75aad4",
@@ -2223,7 +2223,7 @@
       "matched_programs": [],
       "priority": "low",
       "discovered_date": "2026-10-06T16:00:00",
-      "last_updated": "2026-12-12T07:00:33.509803"
+      "last_updated": "2026-12-15T11:17:24.928628"
     }
   ]
 }
